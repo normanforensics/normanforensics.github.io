@@ -1,8 +1,9 @@
 ---
 title: Welcome to my new Blog Site
-description: I recreated my site from scratch to provide a better portfolio and
-  blog for all things DFIR
-date: 2026-11-16
+description: >-
+  I recreated my site from scratch to provide a better portfolio and blog for
+  all things DFIR
+date: 2026-11-15
 image: /images/avatar.jpg
 tags:
   - Contact
