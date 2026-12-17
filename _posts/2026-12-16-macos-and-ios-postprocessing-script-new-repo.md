@@ -1,5 +1,5 @@
 ---
-title: macOS and iOS PostProcessing Script [NEW Repo]
+title: macOS and iOS PostProcessing Script
 description: >-
   I created a new Post Processing Script for macOS and iOS evidences which get
   copied from DMGs and Volumes acquired from an macBook or an iPhone. This
