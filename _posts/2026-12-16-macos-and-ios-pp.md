@@ -1,7 +1,7 @@
 ---
 title: macOS and iOS PostProcessing Script
 description: I created a new Post Processing Script for macOS and iOS evidences which get copied from DMGs and Volumes acquired from an macBook or an iPhone. This Includes Artifacts from Encrypted Itunes/iPhone Backups and SysDiagnose Logs. Regarding Collection, feel free to take a look at my also newly created repo which breathly explains who to acquire data from an iPhone. Acquisition on an macOS System is covered in my 3rd new repo, which covers the creation of an live-usb-stick for Linux/Windows/macOS System to acquire data and do a first triage.
-date: 2026-12-19
+date: 2026-12-17
 image: /images/screenshot-2026-12-16-at-15-10-48.png
 tags:
   - iOS
